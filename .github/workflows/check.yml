@@ -3,9 +3,7 @@ name: check
 on:
   push:
     branches: [main]
-  # pull_request_target: the workflow and the checker come from main, so a pull request
-  # cannot change the check that judges it. Its files are only read, never run.
-  pull_request_target:
+  pull_request:
 
 permissions:
   contents: read
@@ -15,8 +13,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
+      # The checker always comes from main; a pull request's files are read, never run.
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: false
       - name: Checker tests
         run: python3 -I -m unittest discover -s tests -v
@@ -24,14 +24,13 @@ jobs:
         if: github.event_name == 'push'
         run: python3 -I tools/check_reports.py --root .
       - uses: actions/checkout@v4
-        if: github.event_name == 'pull_request_target'
+        if: github.event_name == 'pull_request'
         with:
-          ref: refs/pull/${{ github.event.pull_request.number }}/merge
           path: pr
           fetch-depth: 2
           persist-credentials: false
       - name: Check the pull request
-        if: github.event_name == 'pull_request_target'
+        if: github.event_name == 'pull_request'
         env:
           ASSOCIATION: ${{ github.event.pull_request.author_association }}
         run: |

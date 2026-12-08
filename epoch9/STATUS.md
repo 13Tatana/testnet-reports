@@ -18,7 +18,7 @@ recovery statements agree with the chain. Terms: 1 = 2026-12-06, 2 = 2026-12-07,
 | ext-10 | | | |
 | ext-11 | | | |
 | ext-12 | | | |
-| ext-13 | | | |
+| ext-13 | consistent | consistent | |
 | ext-14 | | | |
 | ext-15 | | | |
 | ext-16 | | | |
@@ -26,7 +26,7 @@ recovery statements agree with the chain. Terms: 1 = 2026-12-06, 2 = 2026-12-07,
 | ext-18 | consistent | | |
 | ext-20 | | | |
 
-The seven reports above were sent by direct message before this repository
+The reports of ext-03, ext-05, ext-06 and ext-18 were sent by direct message before this repository
 existed and were filed here by the coordinator. They count as submitted.
 
 Chain references used for the checks:

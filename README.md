@@ -78,6 +78,8 @@ python3 -m unittest discover -s tests
 python3 tools/check_reports.py --root .
 ```
 
-`seats.json` maps each seat to its pool address. The workflow runs on
-`pull_request_target`, so the checker always comes from `main`; the pull request's
-files are read, never executed.
+`seats.json` maps each seat to its pool address. The workflow runs the checker
+from `main` on the pull request's files, which are read, never executed. A pull
+request can still change the workflow file itself, so before merging look at the
+list of changed files: an operator's pull request touches only its own
+`epoch9/ext-NN/` directory.

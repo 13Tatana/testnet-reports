@@ -18,4 +18,4 @@ Coordinated load window (if any, host observations before and after): NOT RUN. N
 
 Incident or unresolved item: Intermittent QUIC connectivity and missed leader slots investigated with the coordinator. December 7 local UDP diagnostic showed no new receive or send buffer errors during the observation window, zero QUIC socket drops, MC heads 315267 -> 315310, approximately 529 GiB free disk and 49 GiB available memory. Coordinator requested higher UDP buffer limits and approved maintenance for the following term.
 
-Clock (check-clock.py line and its UTC time): December 7 around 16:25 UTC: clock ok: ntpd with 1 selected source, offset +5.356 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes. Current report-time clock check: PENDING.
+Current report preparation: 2026-12-09 16:51:42 UTC; clock ok: ntpd with 1 selected source, offset +0.028 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes.

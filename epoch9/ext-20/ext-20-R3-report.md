@@ -24,4 +24,4 @@ Direct QUIC probes returned 12/200 and 10/200 replies. Coordinated short probes 
 
 Coordinator packet capture confirmed exactly 13 incoming handshake packets per new UDP flow before delivery stopped. The network-path issue was confirmed; the exact filtering location remains unresolved. Both services remained active during diagnostic probes, with zero automatic restarts.
 
-Clock (check-clock.py line and its UTC time): December 8 around 08:23 UTC: clock ok: ntpd with 1 selected source, offset -2.370 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes. Current report-time clock check: PENDING.
+Current report preparation: 2026-12-09 16:51:42 UTC; clock ok: ntpd with 1 selected source, offset +0.028 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes.

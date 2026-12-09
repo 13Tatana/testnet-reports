@@ -18,4 +18,4 @@ Coordinated load window (if any, host observations before and after): NOT RUN. N
 
 Incident or unresolved item: Network-wide basechain signing fence issue, tosnetwork/tos issue 576. Coordinator-authorized validator restart at December 6 05:13:42 UTC did not resolve the issue. Coordinator-authorized re-fence at 05:56:08 UTC, with the old signing ledger preserved. New fence observed at 05:57:40 UTC, MC block 216595. Local signing on both chains confirmed at 06:11:08 UTC. Two manual validator restarts; elections service remained running.
 
-Clock (check-clock.py line and its UTC time): December 6 17:29 UTC: clock ok: ntpd with 1 selected source, offset +6.944 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes. Current report-time clock check: PENDING.
+Current report preparation: 2026-12-09 16:51:42 UTC; clock ok: ntpd with 1 selected source, offset +0.028 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes.

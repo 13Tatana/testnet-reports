@@ -10,7 +10,7 @@ Stake acceptance (result and public receipt or coordinator reference): PASS. Dec
 
 Handover (result, key-block ID, active term and membership): PASS. Term 3 key block 330485, root hash avcWvxync/93Lppgrg2tPfWw5TYBeGvIZEQxsnqSrfY=, December 8 00:00:11 UTC, coordinator reference. Pool elected.
 
-Previous stake recovery (result and receipt, if due): PASS by coordinator reference. December 8 election update reported that all 15 participating pools had recovered their term-2 stakes. Exact transaction receipt remains pending verification.
+Previous stake recovery (result and receipt, if due): PASS. The Elector returned 10336.795526299 TOS on 2026-12-08 at 12:00:03 UTC, LT 592703000007, transaction hash /yrjcpozPipLqWrOVo/7G2w5NKaNHmDJK4F/hn613OQ=. Confirmed by the coordinator in PR #17.
 
 Read check (UTC, successes/20, median/p95, first and last heads): NOT RUN. Retained formal 20-request benchmark for this term unavailable.
 
@@ -24,4 +24,4 @@ Direct QUIC probes returned 12/200 and 10/200 replies. Coordinated short probes 
 
 Coordinator packet capture confirmed exactly 13 incoming handshake packets per new UDP flow before delivery stopped. The network-path issue was confirmed; the exact filtering location remains unresolved. Both services remained active during diagnostic probes, with zero automatic restarts.
 
-Current report preparation: 2026-12-09 16:51:42 UTC; clock ok: ntpd with 1 selected source, offset +0.028 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes.
+Clock (check-clock.py line and its UTC time): Historical observation, 2026-12-08 around 08:23 UTC: clock ok: ntpd with 1 selected source, offset -2.370 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes. At report preparation, 2026-12-09 16:51:42 UTC: clock ok: ntpd with 1 selected source, offset +0.028 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes.

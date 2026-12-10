@@ -10,7 +10,7 @@ Stake acceptance (result and public receipt or coordinator reference): PASS. Dec
 
 Handover (result, key-block ID, active term and membership): PASS. Term 2 key block 270828, root hash cxayge0QNAf+5ODggQjmMqtVEmSi1xt85RIcmFqiE+0=, December 7 00:00:01 UTC, coordinator reference. Pool elected.
 
-Previous stake recovery (result and receipt, if due): PENDING. Exact term-1 stake recovery receipt or coordinator on-chain confirmation required.
+Previous stake recovery (result and receipt, if due): PASS. The Elector returned 10352.788203896 TOS on 2026-12-07 at 12:00:13 UTC, LT 432908000007, transaction hash c2S7ll2sab4rzlVNHCRWAZ+YGnJCxDvAB0UbwuJpqVE=. Confirmed by the coordinator in PR #17.
 
 Read check (UTC, successes/20, median/p95, first and last heads): NOT RUN. Retained formal 20-request benchmark for this term unavailable.
 
@@ -18,4 +18,4 @@ Coordinated load window (if any, host observations before and after): NOT RUN. N
 
 Incident or unresolved item: Intermittent QUIC connectivity and missed leader slots investigated with the coordinator. December 7 local UDP diagnostic showed no new receive or send buffer errors during the observation window, zero QUIC socket drops, MC heads 315267 -> 315310, approximately 529 GiB free disk and 49 GiB available memory. Coordinator requested higher UDP buffer limits and approved maintenance for the following term.
 
-Current report preparation: 2026-12-09 16:51:42 UTC; clock ok: ntpd with 1 selected source, offset +0.028 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes.
+Clock (check-clock.py line and its UTC time): Historical observation, 2026-12-07 around 16:25 UTC: clock ok: ntpd with 1 selected source, offset +5.356 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes. At report preparation, 2026-12-09 16:51:42 UTC: clock ok: ntpd with 1 selected source, offset +0.028 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes.
